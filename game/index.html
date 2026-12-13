@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Arcana — a roguelike deckbuilder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2c4 6 8 9 8 15a8 8 0 1 1-16 0c0-6 4-9 8-15z' fill='%23ff8a3d'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0a1a; }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+           background: radial-gradient(120% 90% at 50% 0%, #2a1c44 0%, #14101f 55%, #070510 100%); }
+  #stage canvas { display: block; touch-action: none; box-shadow: 0 24px 80px rgba(0,0,0,.7); border-radius: 10px; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage" aria-label="Ashen Arcana: a roguelike deckbuilder. Climb the branching map of the reliquary, read enemy intents, spend energy to play cards from your hand, draft new cards and relics, and defeat the Cinder Abbess. Click a card then its target, or use number keys; E ends the turn."></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./vendor/pixi.min.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
